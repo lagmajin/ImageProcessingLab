@@ -1,0 +1,91 @@
+# IDE
+.vs/
+.vscode/
+*.swp
+*.suo
+*.user
+*.user.gwebcfg
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.slnx
+
+# Build
+out/
+build/
+build_j_*/
+bin/
+obj/
+x64/
+x86/
+ARM64/
+Release/
+Debug/
+vcpkg_installed/
+
+# Local DirectX 12 Agility SDK package (downloaded for runtime deployment)
+temp/Microsoft.Direct3D.D3D12.*.nupkg
+temp/agilitysdk-*/
+temp/ffmpeg/
+
+# Submodules temporary
+stashed_broken_modules/
+disabled_modules/
+
+# Files
+*.pdb
+__pycache__/
+*.bak
+*.old
+.kilo/package-lock.json
+build_artifact.txt
+build_output.log
+build_output.txt
+build_*.log
+diff.txt
+test_*.png
+tests/fixtures/generated/
+vc140.pdb
+CMakeSettings.json
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+CMakeLists.txt.user
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+# Generated evaluation and diagnostic output. Keep source fixtures, scripts,
+# plans, and manifests in their owning directories. Store reproducible captures
+# under experiments/<Lab>/captures when they are intended for version control.
+/captures/
+/output/
+/temp/
+/000010de_NVIDIA GeForce RTX 4070 Ti/
+*.dxil
+*.spv
+
+# Local IDE and evaluation configuration
+/EVALUATION_PLAN.md
+/_deps/
+/experiments/*/captures/**/*.png
+/experiments/*/captures/**/*.npy
+/experiments/*/captures/**/*.pfm
+/experiments/*/captures/**/*.exr
+/experiments/*/captures/**/*.avi
+/experiments/*/captures/**/*.mp4
+/experiments/*/captures/**/*blind*key*.json
+
+/Artifact/
+/ArtifactCore/
+/ArtifactWidgets/
+/tests/
+/libs/
+/third_party/
+*.log
+*.pyc
+*.obj
+*.ifc
+*.npy
+*.pfm

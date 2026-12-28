@@ -1,0 +1,36 @@
+# Keep text files and source files stable across Windows, macOS, and Linux.
+* text=auto
+.gitattributes text eol=lf
+
+# Canonical repository/worktree line ending for source and project files.
+*.c       text eol=lf
+*.cc      text eol=lf
+*.cpp     text eol=lf
+*.cxx     text eol=lf
+*.h       text eol=lf
+*.hh      text eol=lf
+*.hpp     text eol=lf
+*.hxx     text eol=lf
+*.ixx     text eol=lf
+*.inc     text eol=lf
+*.cppm    text eol=lf
+*.cmake   text eol=lf
+CMakeLists.txt text eol=lf
+
+# Keep agent/developer instructions and repository metadata portable too.
+*.json    text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.html    text eol=lf
+*.txt     text eol=lf
+*.sha256  text eol=lf
+*.py      text eol=lf
+*.ps1     text eol=lf
+*.sh      text eol=lf
+*.md      text eol=lf
+*.pfm     binary
+*.pgm     binary
+*.ppm     binary
+experiments/OutlineLab/.gitignore text eol=lf
+experiments/OutlineLab/requirements.txt text eol=lf
+.gitignore text eol=lf
